@@ -1,0 +1,20 @@
+GameKit Translation Workbench third-party software
+
+Electron 45.5.0 and Chromium
+Upstream release: https://github.com/electron/electron/releases/tag/v45.5.0
+License and component notices: LICENSE and LICENSES.chromium.html in the Electron distribution.
+
+Python 3.14 (Python Build Standalone)
+Upstream distributions: https://github.com/astral-sh/python-build-standalone/releases
+License: python/lib/python3.14/LICENSE.txt on macOS and python/LICENSE.txt on Windows.
+
+RGBDS 1.0.3 and 1.0.4
+Upstream releases: https://github.com/gbdev/rgbds/releases
+License: LICENSE.txt in each RGBDS tool directory.
+
+NSIS 3.13 (Windows portable launcher)
+Upstream: https://nsis.sourceforge.io/
+License: LICENSE-NSIS.txt in the Windows app resources.
+
+Optional PyBoy is installed separately for side-by-side play.
+Upstream package and source: https://pypi.org/project/pyboy/2.9.0/
