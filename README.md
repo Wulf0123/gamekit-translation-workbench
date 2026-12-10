@@ -18,7 +18,7 @@ pacman -S --needed git make mingw-w64-ucrt-x86_64-gcc
 
 ## Edit and build
 
-1. Set up the disassemblies and obtain the setup patch for your project. The Pokémon Green project has its own downloads and exact checkout instructions. [Pokémon Green translation project](https://github.com/Wulf0123/pokegreen-translation/tree/main/translator)
+1. Set up your local disassemblies and obtain any setup patch from the translation project. For the Green workflow, check out Japanese Green at `953f41b34108621b2bf13c3b1e53abfc9c3e5aec` and U.S. Red at `1982c0c7c5fee5ce28c6e3406cca1f4dc6b2b9c7`. [Japanese Green disassembly](https://github.com/Narishma-gb/pokegreen) · [U.S. Red disassembly](https://github.com/pret/pokered) · [Green translation setup files](https://github.com/Wulf0123/pokegreen-translation/tree/main/translator)
 2. Choose the disassembly folders in the Workbench. If **Prepare Green** appears, select the setup patch supplied by that project. Click **Scan disassemblies**.
 3. Use **Import** to load an edits JSON, then edit in **Strings**. **Export** saves your edits as JSON.
 4. Click **Build**, or use **Run → Export ROM & patch** to write a build and BPS patch to a folder you choose.
@@ -46,3 +46,5 @@ In **Run**, click **Choose runner Python**. Select `workbench-runner/bin/python`
 ## Third-party software
 
 The executable packages include their dependency notices for Electron, Chromium, Python, RGBDS, and the Windows NSIS launcher. PyBoy comes from your separately installed environment and is licensed under LGPL-3.0-only. [Bundled dependency notices](THIRD_PARTY_NOTICES.txt) · [PyBoy license](https://spdx.org/licenses/LGPL-3.0-only.html)
+
+The packages use Electron’s Chromium FFmpeg library with proprietary codecs disabled. [Matching FFmpeg source and build details](https://github.com/Wulf0123/gamekit-translation-workbench/releases/download/v1.0.0/FFmpeg-Source-Electron-45.5.0.tar.gz)
